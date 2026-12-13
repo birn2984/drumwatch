@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:44:57.367Z",
+  "generatedAt": "2026-12-13T09:29:52.776Z",
   "products": [
     {
       "id": "toshiba-tw-84gs5l",
@@ -46,7 +46,7 @@
         "source": "Yahoo!ショッピング",
         "priceConfidence": "cross_source_confirmed",
         "productId": "toshiba-tw-84gs5l",
-        "timestamp": "2026-12-12T11:44:15.752Z"
+        "timestamp": "2026-12-13T09:29:11.132Z"
       },
       "history": [
         {
@@ -761,6 +761,16 @@
           "priceConfidence": "cross_source_confirmed",
           "productId": "toshiba-tw-84gs5l",
           "timestamp": "2026-12-12T11:44:15.752Z"
+        },
+        {
+          "price": 127219,
+          "shopName": "ア-チホ-ルセ-ル",
+          "url": "https://store.shopping.yahoo.co.jp/archholesale/1311820.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "priceConfidence": "cross_source_confirmed",
+          "productId": "toshiba-tw-84gs5l",
+          "timestamp": "2026-12-13T09:29:11.132Z"
         }
       ]
     },
@@ -803,13 +813,13 @@
       ],
       "notes": "ラスターホワイト・左開き。",
       "current": {
-        "price": 178680,
-        "shopName": "PCボンバー 楽天市場店",
-        "url": "https://item.rakuten.co.jp/pc-bomber-shop/253950008783200/?rafcid=wsc_i_is_4288849a-cc6b-4fb2-a112-402c1384a61c",
+        "price": 198000,
+        "shopName": "ア-チホ-ルセ-ル",
+        "url": "https://store.shopping.yahoo.co.jp/archholesale/1312014.html",
         "shipping": "included",
-        "source": "楽天市場",
+        "source": "Yahoo!ショッピング",
         "productId": "sharp-es-8xs1-wl",
-        "timestamp": "2026-12-12T11:44:17.752Z"
+        "timestamp": "2026-12-13T09:29:13.141Z"
       },
       "history": [
         {
@@ -1505,6 +1515,15 @@
           "source": "楽天市場",
           "productId": "sharp-es-8xs1-wl",
           "timestamp": "2026-12-12T11:44:17.752Z"
+        },
+        {
+          "price": 198000,
+          "shopName": "ア-チホ-ルセ-ル",
+          "url": "https://store.shopping.yahoo.co.jp/archholesale/1312014.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "productId": "sharp-es-8xs1-wl",
+          "timestamp": "2026-12-13T09:29:13.141Z"
         }
       ]
     },
@@ -1554,7 +1573,7 @@
         "source": "Yahoo!ショッピング",
         "priceConfidence": "cross_source_confirmed",
         "productId": "sharp-es-8xs1-wr",
-        "timestamp": "2026-12-12T11:44:19.987Z"
+        "timestamp": "2026-12-13T09:29:15.350Z"
       },
       "history": [
         {
@@ -2260,6 +2279,16 @@
           "priceConfidence": "cross_source_confirmed",
           "productId": "sharp-es-8xs1-wr",
           "timestamp": "2026-12-12T11:44:19.987Z"
+        },
+        {
+          "price": 183580,
+          "shopName": "ディーライズ2号",
+          "url": "https://store.shopping.yahoo.co.jp/d-rise2/p000000925109.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "priceConfidence": "cross_source_confirmed",
+          "productId": "sharp-es-8xs1-wr",
+          "timestamp": "2026-12-13T09:29:15.350Z"
         }
       ]
     },
@@ -2307,9 +2336,8 @@
         "url": "https://store.shopping.yahoo.co.jp/ebest/iset000005361.html",
         "shipping": "included",
         "source": "Yahoo!ショッピング",
-        "priceConfidence": "cross_source_confirmed",
         "productId": "aqua-aqw-dms10a-l",
-        "timestamp": "2026-12-12T11:44:22.155Z"
+        "timestamp": "2026-12-13T09:29:17.570Z"
       },
       "history": [
         {
@@ -2998,6 +3026,15 @@
           "priceConfidence": "cross_source_confirmed",
           "productId": "aqua-aqw-dms10a-l",
           "timestamp": "2026-12-12T11:44:22.155Z"
+        },
+        {
+          "price": 156196,
+          "shopName": "イーベスト",
+          "url": "https://store.shopping.yahoo.co.jp/ebest/iset000005361.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "productId": "aqua-aqw-dms10a-l",
+          "timestamp": "2026-12-13T09:29:17.570Z"
         }
       ]
     },
@@ -3046,7 +3083,7 @@
         "shipping": "included",
         "source": "Yahoo!ショッピング",
         "productId": "aqua-aqw-dms10a-r",
-        "timestamp": "2026-12-12T11:44:24.392Z"
+        "timestamp": "2026-12-13T09:29:19.747Z"
       },
       "history": [
         {
@@ -3705,6 +3742,15 @@
           "source": "Yahoo!ショッピング",
           "productId": "aqua-aqw-dms10a-r",
           "timestamp": "2026-12-12T11:44:24.392Z"
+        },
+        {
+          "price": 156800,
+          "shopName": "Joshin web",
+          "url": "https://store.shopping.yahoo.co.jp/joshin/4582678514202-21-21947.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "productId": "aqua-aqw-dms10a-r",
+          "timestamp": "2026-12-13T09:29:19.747Z"
         }
       ]
     },
@@ -3752,7 +3798,7 @@
         "shipping": "included",
         "source": "Yahoo!ショッピング",
         "productId": "panasonic-na-sd10ubl",
-        "timestamp": "2026-12-12T11:44:26.559Z"
+        "timestamp": "2026-12-13T09:29:21.940Z"
       },
       "history": [
         {
@@ -4435,6 +4481,15 @@
           "source": "Yahoo!ショッピング",
           "productId": "panasonic-na-sd10ubl",
           "timestamp": "2026-12-12T11:44:26.559Z"
+        },
+        {
+          "price": 177800,
+          "shopName": "XPRICE Yahoo!店",
+          "url": "https://store.shopping.yahoo.co.jp/aprice/4550719001721.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "productId": "panasonic-na-sd10ubl",
+          "timestamp": "2026-12-13T09:29:21.940Z"
         }
       ]
     },
@@ -4477,12 +4532,12 @@
       "notes": "左開き。乾燥方式は公式表記「風アイロン（低温ヒート式）」。",
       "current": {
         "price": 206477,
-        "shopName": "murauchi.co.jp",
-        "url": "https://store.shopping.yahoo.co.jp/murauchi/2501000387569.html",
+        "shopName": "家電と雑貨のemon(えもん)",
+        "url": "https://store.shopping.yahoo.co.jp/emon-shop/bd-cx100pl-w.html",
         "shipping": "included",
         "source": "Yahoo!ショッピング",
         "productId": "hitachi-bd-cx100pl",
-        "timestamp": "2026-12-12T11:44:28.752Z"
+        "timestamp": "2026-12-13T09:29:24.154Z"
       },
       "history": [
         {
@@ -5169,6 +5224,15 @@
           "source": "Yahoo!ショッピング",
           "productId": "hitachi-bd-cx100pl",
           "timestamp": "2026-12-12T11:44:28.752Z"
+        },
+        {
+          "price": 206477,
+          "shopName": "家電と雑貨のemon(えもん)",
+          "url": "https://store.shopping.yahoo.co.jp/emon-shop/bd-cx100pl-w.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "productId": "hitachi-bd-cx100pl",
+          "timestamp": "2026-12-13T09:29:24.154Z"
         }
       ]
     },
@@ -5216,7 +5280,7 @@
         "shipping": "included",
         "source": "Yahoo!ショッピング",
         "productId": "hitachi-bd-cx100pr",
-        "timestamp": "2026-12-12T11:44:30.943Z"
+        "timestamp": "2026-12-13T09:29:26.353Z"
       },
       "history": [
         {
@@ -5917,6 +5981,15 @@
           "source": "Yahoo!ショッピング",
           "productId": "hitachi-bd-cx100pr",
           "timestamp": "2026-12-12T11:44:30.943Z"
+        },
+        {
+          "price": 206476,
+          "shopName": "ECカレント",
+          "url": "https://store.shopping.yahoo.co.jp/eccurrent/iset000005776.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "productId": "hitachi-bd-cx100pr",
+          "timestamp": "2026-12-13T09:29:26.353Z"
         }
       ]
     },
@@ -5965,7 +6038,7 @@
         "shipping": "included",
         "source": "Yahoo!ショッピング",
         "productId": "panasonic-na-lx127el",
-        "timestamp": "2026-12-12T11:44:33.152Z"
+        "timestamp": "2026-12-13T09:29:28.541Z"
       },
       "history": [
         {
@@ -6651,6 +6724,15 @@
           "source": "Yahoo!ショッピング",
           "productId": "panasonic-na-lx127el",
           "timestamp": "2026-12-12T11:44:33.152Z"
+        },
+        {
+          "price": 290000,
+          "shopName": "デンキヤ2 ヤフー店",
+          "url": "https://store.shopping.yahoo.co.jp/denkiya2/mana-lx127elw.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "productId": "panasonic-na-lx127el",
+          "timestamp": "2026-12-13T09:29:28.541Z"
         }
       ]
     },
@@ -6699,7 +6781,7 @@
         "shipping": "included",
         "source": "楽天市場",
         "productId": "panasonic-na-lx127er",
-        "timestamp": "2026-12-12T11:44:35.351Z"
+        "timestamp": "2026-12-13T09:29:30.733Z"
       },
       "history": [
         {
@@ -7138,6 +7220,15 @@
           "source": "楽天市場",
           "productId": "panasonic-na-lx127er",
           "timestamp": "2026-12-12T11:44:35.351Z"
+        },
+        {
+          "price": 318232,
+          "shopName": "apex楽天市場店",
+          "url": "https://item.rakuten.co.jp/surprise-shop/na-lx127er-w/?rafcid=wsc_i_is_4288849a-cc6b-4fb2-a112-402c1384a61c",
+          "shipping": "included",
+          "source": "楽天市場",
+          "productId": "panasonic-na-lx127er",
+          "timestamp": "2026-12-13T09:29:30.733Z"
         }
       ]
     },
@@ -7180,13 +7271,13 @@
       ],
       "notes": "左開き。消費電力量・時間は通常の洗濯～乾燥時。後継TW-137XP6は2026年10月発売予定。",
       "current": {
-        "price": 212978,
+        "price": 212961,
         "shopName": "ア-チホ-ルセ-ル",
         "url": "https://store.shopping.yahoo.co.jp/archholesale/1311402.html",
         "shipping": "included",
         "source": "Yahoo!ショッピング",
         "productId": "toshiba-tw-127xp5l",
-        "timestamp": "2026-12-12T11:44:37.633Z"
+        "timestamp": "2026-12-13T09:29:32.973Z"
       },
       "history": [
         {
@@ -7864,6 +7955,15 @@
           "source": "Yahoo!ショッピング",
           "productId": "toshiba-tw-127xp5l",
           "timestamp": "2026-12-12T11:44:37.633Z"
+        },
+        {
+          "price": 212961,
+          "shopName": "ア-チホ-ルセ-ル",
+          "url": "https://store.shopping.yahoo.co.jp/archholesale/1311402.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "productId": "toshiba-tw-127xp5l",
+          "timestamp": "2026-12-13T09:29:32.973Z"
         }
       ]
     },
@@ -7907,12 +8007,12 @@
       "notes": "右開き。消費電力量・時間は通常の洗濯～乾燥時。後継TW-137XP6は2026年10月発売予定。",
       "current": {
         "price": 224094,
-        "shopName": "バリュー・ショッピング",
-        "url": "https://store.shopping.yahoo.co.jp/value-shopping/tw127xp5rw-4904530136139.html",
+        "shopName": "ぎおん",
+        "url": "https://store.shopping.yahoo.co.jp/gion/tw-127xp5r-w.html",
         "shipping": "included",
         "source": "Yahoo!ショッピング",
         "productId": "toshiba-tw-127xp5r",
-        "timestamp": "2026-12-12T11:44:39.852Z"
+        "timestamp": "2026-12-13T09:29:35.156Z"
       },
       "history": [
         {
@@ -8595,6 +8695,15 @@
           "source": "Yahoo!ショッピング",
           "productId": "toshiba-tw-127xp5r",
           "timestamp": "2026-12-12T11:44:39.852Z"
+        },
+        {
+          "price": 224094,
+          "shopName": "ぎおん",
+          "url": "https://store.shopping.yahoo.co.jp/gion/tw-127xp5r-w.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "productId": "toshiba-tw-127xp5r",
+          "timestamp": "2026-12-13T09:29:35.156Z"
         }
       ]
     },
@@ -8644,7 +8753,7 @@
         "source": "楽天市場",
         "priceConfidence": "cross_source_confirmed",
         "productId": "panasonic-na-lx129dl",
-        "timestamp": "2026-12-12T11:44:41.983Z"
+        "timestamp": "2026-12-13T09:29:37.369Z"
       },
       "history": [
         {
@@ -9333,6 +9442,16 @@
           "priceConfidence": "cross_source_confirmed",
           "productId": "panasonic-na-lx129dl",
           "timestamp": "2026-12-12T11:44:41.983Z"
+        },
+        {
+          "price": 294800,
+          "shopName": "ECカレント",
+          "url": "https://item.rakuten.co.jp/ec-current/2000000000479/?rafcid=wsc_i_is_4288849a-cc6b-4fb2-a112-402c1384a61c",
+          "shipping": "included",
+          "source": "楽天市場",
+          "priceConfidence": "cross_source_confirmed",
+          "productId": "panasonic-na-lx129dl",
+          "timestamp": "2026-12-13T09:29:37.369Z"
         }
       ]
     },
@@ -9422,7 +9541,7 @@
         "shipping": "included",
         "source": "Yahoo!ショッピング",
         "productId": "toshiba-tw-127xp4l",
-        "timestamp": "2026-12-12T11:44:46.389Z"
+        "timestamp": "2026-12-13T09:29:41.740Z"
       },
       "history": [
         {
@@ -10072,6 +10191,15 @@
           "source": "Yahoo!ショッピング",
           "productId": "toshiba-tw-127xp4l",
           "timestamp": "2026-12-12T11:44:46.389Z"
+        },
+        {
+          "price": 209800,
+          "shopName": "XPRICE Yahoo!店",
+          "url": "https://store.shopping.yahoo.co.jp/aprice/4904530128790.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "productId": "toshiba-tw-127xp4l",
+          "timestamp": "2026-12-13T09:29:41.740Z"
         }
       ]
     },
@@ -10923,7 +11051,7 @@
         "shipping": "included",
         "source": "Yahoo!ショッピング",
         "productId": "sharp-es-x12c-sr",
-        "timestamp": "2026-12-12T11:44:57.342Z"
+        "timestamp": "2026-12-13T09:29:52.741Z"
       },
       "history": [
         {
@@ -11195,6 +11323,15 @@
           "source": "Yahoo!ショッピング",
           "productId": "sharp-es-x12c-sr",
           "timestamp": "2026-12-12T11:44:57.342Z"
+        },
+        {
+          "price": 167607,
+          "shopName": "ハウマッチYahoo!店",
+          "url": "https://store.shopping.yahoo.co.jp/howmuch/lt0014617.html",
+          "shipping": "included",
+          "source": "Yahoo!ショッピング",
+          "productId": "sharp-es-x12c-sr",
+          "timestamp": "2026-12-13T09:29:52.741Z"
         }
       ]
     }
